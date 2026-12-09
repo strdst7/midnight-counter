@@ -39,7 +39,7 @@
     "@midnight-ntwrk/wallet-sdk-hd": "3.0.1",
     "@midnight-ntwrk/wallet-sdk-shielded": "2.1.0",
     "@midnight-ntwrk/wallet-sdk-unshielded-wallet": "2.1.0",
-    "ws": "^8.20.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
